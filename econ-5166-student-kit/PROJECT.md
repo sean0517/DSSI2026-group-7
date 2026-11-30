@@ -91,4 +91,6 @@ AI 只整理學生提供或明確確認的姓名與工作，不自行指派 PM�
 | 林丞翊 | 撰寫研究方法第一階段（車手-賽季五組駕駛風格特徵、K-means 分群與避免資料洩漏的設計），補上研究問題二；第 3 節新增欄位定義、範例表與來源表；第 4 節新增預期主要結果 | [`66c23f5`](https://github.com/sean0517/DSSI2026-group-7/commit/66c23f5) — 已推送並核對（2026-10-17） |
 | 林丞翊 | 修改研究方法第二階段：目標改為前三名預測，進站與單圈特徵改以該車手前 5 場平均計算，確保只用賽前資訊 | [`3d35a5a`](https://github.com/sean0517/DSSI2026-group-7/commit/3d35a5a) — 已推送並核對（2026-10-17） |
 | 林丞翊 | 依 PM 10-13 檢查意見修改第 3、4 節（`style_cluster_prev`、編碼規則、假說修正）；定稿第一階段方法（5 場門檻、特徵全部減隊友、分群只用 2011–2021 年估計、公式）；以拆解法加入車隊風格，第二階段以車隊策略傾向取代 `n_pit_stops` 並補 logistic regression 公式 | [`c7538ae`](https://github.com/sean0517/DSSI2026-group-7/commit/c7538ae) — 已推送並核對（2026-10-17） |
+| 林丞翊 | 依組員簡報〈F1 名次預測模型〉建立名次預測資料表（`build_rank_table.ipynb`，產生 `f1_rank_train.csv`、`f1_rank_test.csv`）並執行預測分析（`f1_rank_prediction.ipynb`：2 個基準線、7 個模型、2021–2024 滾動測試） | [`27d161d`](https://github.com/sean0517/DSSI2026-group-7/commit/27d161d) — 已推送並核對（2026-12-01） |
+| 林丞翊 | 更新 `PROJECT.md`：登記名次預測訓練／測試檔；記錄放棄分群、改做名次預測的方向；填寫目前資料與任務、工具偏好與 AI Agent Context | [`27d161d`](https://github.com/sean0517/DSSI2026-group-7/commit/27d161d) — 已推送並核對（2026-12-01） |
 | 蔡昇諺 | 待本人確認（會議紀錄分工：第 3、4 節，與林丞翊共同負責） | 尚無 commit 紀錄 |
