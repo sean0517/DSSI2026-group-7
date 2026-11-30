@@ -15,7 +15,10 @@
 
 ## Research Question
 
-- 待本組先用自己的話填寫：關心的現象或初步疑問，以及為什麼想研究。不必已有正式題目；AI 依本組想法協助釐清，教師範例不代表本組構想。
+- **目前方向（學生於 2026-12-01 確認）**：放棄駕駛風格分群，改為只做預測。預測時點在排位賽結束後、正賽開跑前，只用賽前已知資訊預測每位車手的正賽完賽名次（第 1 到 20 名，`positionOrder`）。方法依組員簡報〈F1 名次預測模型〉。
+- **改變原因（學生說明）**：原本 [proposal](report/proposal.md) 的「前三名分類＋駕駛風格分群」做出來準確率太高，教授要求提高難度。
+- **原設計**：`report/proposal.md` 仍是舊版內容（前三名二元分類、K-means 駕駛風格分群、2012–2022 訓練／2023–2024 測試、以 F1 score 與 AUC 評估），尚未依新方向修改。
+- **待確認**：proposal 是否需要依新方向修改或重交（待詢問教授）；期末報告第 1、3、4 節的方法、資料需求與假說需依新方向改寫。
 
 ## Team
 
@@ -23,7 +26,7 @@
 
 AI 只整理學生提供或明確確認的姓名與工作，不自行指派 PM／DE／DA，也不從 Git 作者、電腦帳號、檔名、範本示例或檔案提供者推定作者或責任；保留有依據的既有作者，不自動改成本次提供檔案的學生。等待回答時可先進行不依賴歸屬的檢查或討論。保留下列既有欄位，按已確認名單一人一列；尚無名單時保持空表，不先填入 3 或 4 位假成員。`Role` 記錄學生提供的角色與實際工作，確認姓名與工作不需額外要求學號或 GitHub 帳號。
 
-目前對話的學生：待確認（依本次對話更新，不自動沿用上一次的對話者）。
+目前對話的學生：林丞翊（2026-12-01 本人確認；依本次對話更新，不自動沿用上一次的對話者）。
 
 | Name | Student ID | GitHub Account | Role |
 | --- | --- | --- | --- |
@@ -35,7 +38,7 @@ AI 只整理學生提供或明確確認的姓名與工作，不自行指派 PM�
 
 ## Student Preferences
 
-- Tool / artifact format: 待詢問學生（Python／Jupyter、R／R Markdown；明確選用 Stata 時依專用格式）
+- Tool / artifact format: Python／Jupyter Notebook（依現有 `data/code/` 與 `finding/` 的 notebook，2026-12-01 學生同意記錄）
 - Report language: 繁體中文（台灣用語，zh-TW；教師預設，學生明確指定其他語言時優先沿用）
 - Other explicit preferences: 尚未提供
 
@@ -48,15 +51,16 @@ AI 只整理學生提供或明確確認的姓名與工作，不自行指派 PM�
 | Student | AI tool / client | Model | Agent entrypoint | Source |
 | --- | --- | --- | --- | --- |
 | 黃敬翔 | --- | --- | --- | --- |
+| 林丞翊 | Claude Code（Claude 桌面 app 的 Code 分頁） | Claude Opus 5.5（`claude-opus-5-5`） | `CLAUDE.md`（匯入 `AGENTS.md`） | 目前執行環境（2026-12-01） |
 
 ## Data and Current Focus
 
 | Field | Details |
 | --- | --- |
-| Data sources / documentation | 待填 |
-| Unit of observation | 待填 |
-| Current task / target variables | 待填 |
-| Assignment constraints | 待填 |
+| Data sources / documentation | Ergast F1 原始資料（[data/raw/](data/raw/)，尚無 raw 說明文件）；組員建立的建模大表 [data/processed/f1_final.csv](data/processed/f1_final.csv)（由 [build_final_table.ipynb](data/code/build_final_table.ipynb) 產生，尚無 processed 說明文件）。名次預測用的訓練／測試檔見下方 Data Artifacts |
+| Unit of observation | 一位車手在一場正賽（主鍵 `raceId`、`driverId`，不含衝刺賽）；2018–2024 年，149 場、2,979 筆 |
+| Current task / target variables | 正賽完賽名次預測，目標變數 `positionOrder`（1 到該場出賽人數）。2018–2020 年為訓練資料，2021–2024 年逐年滾動測試（某年測完後才併入下一次訓練）；分析見 [finding/f1_rank_prediction.ipynb](finding/f1_rank_prediction.ipynb) |
+| Assignment constraints | 特徵只能使用排位賽結束、正賽開跑前已知的資訊；stage、commit、push 由學生在 VS Code 自行操作 |
 
 ## Data Artifacts
 
@@ -64,6 +68,8 @@ AI 只整理學生提供或明確確認的姓名與工作，不自行指派 PM�
 
 | Dataset | Role | Data file | Documentation | Processing notebook | Verification | SHA-256 |
 | --- | --- | --- | --- | --- | --- | --- |
+| F1 名次預測訓練檔（2018–2020，59 場、1,180 筆；一列 = 車手 × 正賽，主鍵 `raceId`、`driverId`；目標 `positionOrder`） | train | [data/processed/f1_rank_train.csv](data/processed/f1_rank_train.csv) | 尚無獨立 processed 說明文件；欄位與規則見處理 notebook README | [data/code/build_rank_table.ipynb](data/code/build_rank_table.ipynb) | 2026-11-28 執行：與 `results.csv` 合併 2,979 筆全部接上且列數不變；每場名次為 1 到出賽人數的連續整數；與測試檔沒有共同比賽；寫入後重新讀取，列數、欄位、數值一致；刪除後重跑一次，hash 相同。限制：上游 `f1_final.csv` 尚未登記，也沒有 processed 說明文件 | `f2ff365ec23cfe2a5e4c8d265bc512ac25fde90e30f8c930547eb3a4249df832` |
+| F1 名次預測測試檔（2021–2024，90 場、1,799 筆；滾動式測試年，某年測完後才併入下一次訓練） | test | [data/processed/f1_rank_test.csv](data/processed/f1_rank_test.csv) | 同上 | [data/code/build_rank_table.ipynb](data/code/build_rank_table.ipynb) | 同上（2026-11-28），並已由 [finding/f1_rank_prediction.ipynb](finding/f1_rank_prediction.ipynb) 以此 hash 讀取 | `ac935b09a00776622e4b971510497b1302c1226e7ff68ee2ebd76ffbb5775963` |
 
 路徑與連結相對於本專案根目錄。Role 記錄 raw／analysis／train／test 或已確認用途；Verification 說明實際執行的檢查、日期與限制，未完成時明列 pending／failed。SHA-256 由實際檔案計算。外部整理檔沒有產生程式可記 not available；原始來源可記 not applicable (source)。
 
