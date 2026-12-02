@@ -95,10 +95,10 @@ AI 只整理學生提供或明確確認的姓名與工作，不自行指派 PM�
 | 林丞翊 | 依 PM 10-13 檢查意見修改第 3、4 節（`style_cluster_prev`、編碼規則、假說修正）；定稿第一階段方法（5 場門檻、特徵全部減隊友、分群只用 2011–2021 年估計、公式）；以拆解法加入車隊風格，第二階段以車隊策略傾向取代 `n_pit_stops` 並補 logistic regression 公式 | [`c7538ae`](https://github.com/sean0517/DSSI2026-group-7/commit/c7538ae) — 已推送並核對（2026-10-17） |
 | 林丞翊 | 依組員簡報〈F1 名次預測模型〉建立名次預測資料表（`build_rank_table.ipynb`，產生 `f1_rank_train.csv`、`f1_rank_test.csv`）並執行預測分析（`f1_rank_prediction.ipynb`：2 個基準線、7 個模型、2021–2024 滾動測試） | [`27d161d`](https://github.com/sean0517/DSSI2026-group-7/commit/27d161d) — 已推送並核對（2026-12-01） |
 | 林丞翊 | 更新 `PROJECT.md`：登記名次預測訓練／測試檔；記錄放棄分群、改做名次預測的方向；填寫目前資料與任務、工具偏好與 AI Agent Context | [`27d161d`](https://github.com/sean0517/DSSI2026-group-7/commit/27d161d) — 已推送並核對（2026-12-01） |
-| 林丞翊 | 依教授要求做延伸分析，建立兩份資料表：隊友對決表（`build_teammate_table.ipynb` → `f1_teammate_h2h.csv`）與 2020–2024 逐站積分表（`build_season_table.ipynb` → `f1_season_points.csv`） | 待提交 |
-| 林丞翊 | 車手能力分析（`f1_driver_ability.ipynb`）：隊友對決 Bradley–Terry 排名、雨天 vs 晴天檢定、車手 × 賽道檢定，含置換檢定與 BH 校正 | 待提交 |
-| 林丞翊 | 正賽型車手分析（`f1_sunday_drivers.ipynb`）：以名次預測 Lasso 的樣本外殘差找出常超出預期的車手，含天花板效應調整、隊友相減穩健性、置換檢定與排位 vs 正賽比較 | 待提交 |
-| 林丞翊 | 冠軍模擬（`f1_title_simulation.ipynb`）：Plackett–Luce 估計實力並模擬 2021–2024 每站結束後的奪冠機率，與只看積分的基準比較 log score 與校準 | 待提交 |
+| 林丞翊 | 依教授要求做延伸分析，建立兩份資料表：隊友對決表（`build_teammate_table.ipynb` → `f1_teammate_h2h.csv`）與 2020–2024 逐站積分表（`build_season_table.ipynb` → `f1_season_points.csv`） | [`bb81bfa`](https://github.com/sean0517/DSSI2026-group-7/commit/bb81bfa) — 已推送並核對（2026-12-02） |
+| 林丞翊 | 車手能力分析（`f1_driver_ability.ipynb`）：隊友對決 Bradley–Terry 排名、雨天 vs 晴天檢定、車手 × 賽道檢定，含置換檢定與 BH 校正 | [`bb81bfa`](https://github.com/sean0517/DSSI2026-group-7/commit/bb81bfa) — 已推送並核對（2026-12-02） |
+| 林丞翊 | 正賽型車手分析（`f1_sunday_drivers.ipynb`）：以名次預測 Lasso 的樣本外殘差找出常超出預期的車手，含天花板效應調整、隊友相減穩健性、置換檢定與排位 vs 正賽比較 | [`bb81bfa`](https://github.com/sean0517/DSSI2026-group-7/commit/bb81bfa) — 已推送並核對（2026-12-02） |
+| 林丞翊 | 冠軍模擬（`f1_title_simulation.ipynb`）：Plackett–Luce 估計實力並模擬 2021–2024 每站結束後的奪冠機率，與只看積分的基準比較 log score 與校準 | [`bb81bfa`](https://github.com/sean0517/DSSI2026-group-7/commit/bb81bfa) — 已推送並核對（2026-12-02） |
 | 林丞翊 | 將上述延伸分析的圖與結論整理成 Claude Docs 文件與網頁版 artifact（外部成果，需另 commit 說明或連結紀錄才可追溯） | 待提交 |
-| 林丞翊 | 更新 `PROJECT.md`：登記隊友對決表與逐站積分表，新增延伸分析的貢獻紀錄 | 待提交 |
+| 林丞翊 | 更新 `PROJECT.md`：登記隊友對決表與逐站積分表，新增延伸分析的貢獻紀錄 | [`bb81bfa`](https://github.com/sean0517/DSSI2026-group-7/commit/bb81bfa) — 已推送並核對（2026-12-02） |
 | 蔡昇諺 | 待本人確認（會議紀錄分工：第 3、4 節，與林丞翊共同負責） | 尚無 commit 紀錄 |
