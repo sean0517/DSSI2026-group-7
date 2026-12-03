@@ -102,5 +102,4 @@ AI 只整理學生提供或明確確認的姓名與工作，不自行指派 PM�
 | 林丞翊 | 冠軍模擬（`f1_title_simulation.ipynb`）：Plackett–Luce 估計實力並模擬 2021–2024 每站結束後的奪冠機率，與只看積分的基準比較 log score 與校準 | [`bb81bfa`](https://github.com/sean0517/DSSI2026-group-7/commit/bb81bfa) — 已推送並核對（2026-12-02） |
 | 林丞翊 | 將上述延伸分析的圖與結論整理成 Claude Docs 文件與網頁版 artifact（外部成果，需另 commit 說明或連結紀錄才可追溯） | 待提交 |
 | 林丞翊 | 更新 `PROJECT.md`：登記隊友對決表與逐站積分表，新增延伸分析的貢獻紀錄 | [`bb81bfa`](https://github.com/sean0517/DSSI2026-group-7/commit/bb81bfa) — 已推送並核對（2026-12-02） |
-| 蔡昇諺 | 待本人確認（會議紀錄分工：第 3、4 節，與林丞翊共同負責） | 尚無 commit 紀錄 |
-| 蔡昇諺 | 依已確認的新方向，以 AI 協作對照原 proposal、組員〈F1 名次預測模型〉與現有 Notebook，另寫 [refined proposal](report/proposal_refined.md)，整理名次預測研究問題、35 欄賽前特徵設計、七模型及兩基準的時間驗證方法，並記錄來源差異與待重跑項目；2026-12-03 補充分群改善有限及研究轉向的理由 | 待提交（貢獻紀錄未完成） |
+| 蔡昇諺 | 依名次預測新方向，以 AI 協作撰寫 [refined proposal](report/proposal_refined.md)：整理研究問題、35 欄賽前特徵、七模型與兩基準的逐年回測設計，補充分群改善有限與研究轉向的理由，並標明模型待修正及重跑項目 | [`abfa411`](https://github.com/sean0517/DSSI2026-group-7/commit/abfa411) — 已推送並核對（2026-12-03） |
