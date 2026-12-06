@@ -26,7 +26,7 @@
 
 AI 只整理學生提供或明確確認的姓名與工作，不自行指派 PM／DE／DA，也不從 Git 作者、電腦帳號、檔名、範本示例或檔案提供者推定作者或責任；保留有依據的既有作者，不自動改成本次提供檔案的學生。等待回答時可先進行不依賴歸屬的檢查或討論。保留下列既有欄位，按已確認名單一人一列；尚無名單時保持空表，不先填入 3 或 4 位假成員。`Role` 記錄學生提供的角色與實際工作，確認姓名與工作不需額外要求學號或 GitHub 帳號。
 
-目前對話的學生：蔡昇諺（身分依本次對話既有確認，2026-12-03 沿用）。
+目前對話的學生：黃敬翔（2026-12-06 本人確認；依本次對話更新，不自動沿用上一次的對話者）。
 
 | Name | Student ID | GitHub Account | Role |
 | --- | --- | --- | --- |
@@ -50,7 +50,7 @@ AI 只整理學生提供或明確確認的姓名與工作，不自行指派 PM�
 
 | Student | AI tool / client | Model | Agent entrypoint | Source |
 | --- | --- | --- | --- | --- |
-| 黃敬翔 | --- | --- | --- | --- |
+| 黃敬翔 | Claude Code（VS Code 擴充功能） | Claude Opus 5.5（`claude-opus-5-5`） | `CLAUDE.md`（匯入 `AGENTS.md`） | 目前執行環境（2026-12-06） |
 | 林丞翊 | Claude Code（Claude 桌面 app 的 Code 分頁） | Claude Opus 5.5（`claude-opus-5-5`） | `CLAUDE.md`（匯入 `AGENTS.md`） | 目前執行環境（2026-12-01） |
 | 蔡昇諺 | Codex 桌面 app | GPT-6（完整型號未確認） | `AGENTS.md` | 身分沿用對話確認，client 與模型家族依本次執行環境（2026-12-03） |
 
@@ -103,3 +103,4 @@ AI 只整理學生提供或明確確認的姓名與工作，不自行指派 PM�
 | 林丞翊 | 將上述延伸分析的圖與結論整理成 Claude Docs 文件與網頁版 artifact（外部成果，需另 commit 說明或連結紀錄才可追溯） | 待提交 |
 | 林丞翊 | 更新 `PROJECT.md`：登記隊友對決表與逐站積分表，新增延伸分析的貢獻紀錄 | [`bb81bfa`](https://github.com/sean0517/DSSI2026-group-7/commit/bb81bfa) — 已推送並核對（2026-12-02） |
 | 蔡昇諺 | 依名次預測新方向，以 AI 協作撰寫 [refined proposal](report/proposal_refined.md)：整理研究問題、35 欄賽前特徵、七模型與兩基準的逐年回測設計，補充分群改善有限與研究轉向的理由，並標明模型待修正及重跑項目 | [`abfa411`](https://github.com/sean0517/DSSI2026-group-7/commit/abfa411) — 已推送並核對（2026-12-03） |
+| 黃敬翔 | 以 AI 協作依 refined proposal 修正名次預測：`f1_rank_prediction.ipynb` 與 `f1_sunday_drivers.ipynb` 排除賽後天氣（37 → 35 欄）、同分改依起跑位置與 `driverId` 並重新執行；新增同分診斷、各測試年 Lasso 保留變數、依完賽狀態與名次區段的誤差分析；更新 `proposal_refined.md` 第 4、5 節的修訂後結果 | [`b1380ef`](https://github.com/sean0517/DSSI2026-group-7/commit/b1380ef) — 已推送並核對（2026-12-06） |
