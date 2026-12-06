@@ -18,7 +18,7 @@
 - **目前方向（學生於 2026-12-01 確認）**：放棄駕駛風格分群，改為只做預測。預測時點在排位賽結束後、正賽開跑前，只用賽前已知資訊預測每位車手的正賽完賽名次（第 1 到 20 名，`positionOrder`）。方法依組員簡報〈F1 名次預測模型〉。
 - **改變原因（學生於 2026-12-03 補充）**：前期比較基本版、加入車手群及加入車隊群的前三名預測，分群帶來的改善有限且各指標未呈現一致優勢，因此決定移除分群、聚焦預測。先前亦記錄教授要求提高預測難度，本組將目標擴大為全場名次，形成 [refined proposal](report/proposal_refined.md) 的新方向。
 - **提案版本**：[原 proposal](report/proposal.md) 保存前三名分類與分群的設計；[refined proposal](report/proposal_refined.md) 為 2026-12-01 依學生要求另寫、2026-12-03 補充動機的名次預測版，沿用六節格式與七模型、兩基準的逐年回測設計。
-- **待完成與核對**：refined proposal 已標明正式賽前版將排除事後實際天氣，並以賽前起跑位置、固定 ID 處理預測同分；相關模型尚待修改與重跑。來源頁面的四變數 Lasso 與本地五變數重現結果分別列為既有試作，提案及期末繳交版本待組內審閱。
+- **待完成與核對**：2026-12-06 已依 refined proposal 修正 [f1_rank_prediction.ipynb](finding/f1_rank_prediction.ipynb) 與 [f1_sunday_drivers.ipynb](finding/f1_sunday_drivers.ipynb)（排除事後實際天氣、同分改依起跑位置與固定 ID）並重新執行；Lasso 與基準線結果不變，樹模型比較不穩定，另補完賽狀態、名次區段與各年保留變數分析。提案及期末繳交版本仍待組內審閱；processed／raw 說明文件、遙測欄位核對仍待完成。
 
 ## Team
 
