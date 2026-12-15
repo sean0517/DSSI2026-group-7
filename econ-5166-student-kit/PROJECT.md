@@ -104,3 +104,4 @@ AI 只整理學生提供或明確確認的姓名與工作，不自行指派 PM�
 | 林丞翊 | 更新 `PROJECT.md`：登記隊友對決表與逐站積分表，新增延伸分析的貢獻紀錄 | [`bb81bfa`](https://github.com/sean0517/DSSI2026-group-7/commit/bb81bfa) — 已推送並核對（2026-12-02） |
 | 蔡昇諺 | 依名次預測新方向，以 AI 協作撰寫 [refined proposal](report/proposal_refined.md)：整理研究問題、35 欄賽前特徵、七模型與兩基準的逐年回測設計，補充分群改善有限與研究轉向的理由，並標明模型待修正及重跑項目 | [`abfa411`](https://github.com/sean0517/DSSI2026-group-7/commit/abfa411) — 已推送並核對（2026-12-03） |
 | 黃敬翔 | 以 AI 協作依 refined proposal 修正名次預測：`f1_rank_prediction.ipynb` 與 `f1_sunday_drivers.ipynb` 排除賽後天氣（37 → 35 欄）、同分改依起跑位置與 `driverId` 並重新執行；新增同分診斷、各測試年 Lasso 保留變數、依完賽狀態與名次區段的誤差分析；更新 `proposal_refined.md` 第 4、5 節的修訂後結果 | [`b1380ef`](https://github.com/sean0517/DSSI2026-group-7/commit/b1380ef) — 已推送並核對（2026-12-06） |
+| 黃敬翔 | 以 AI 協作新增延伸分析 [`f1_rank_median_lasso.ipynb`](finding/f1_rank_median_lasso.ipynb)：以中位數 Lasso（L1 分位數回歸）預測每位車手最可能名次（測試 MAE 3.007 vs 主模型 3.208），與主模型及唯一名次下的匈牙利演算法指派比較，並做樂觀／悲觀情境與預測區間校準 | 待提交 |
