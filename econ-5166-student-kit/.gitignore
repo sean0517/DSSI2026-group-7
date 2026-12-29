@@ -15,3 +15,5 @@ data/temp/*
 *.blg
 *.bcf
 *.run.xml
+data/raw/f1tel_out/
+data/raw/f1tel_out*.zip
